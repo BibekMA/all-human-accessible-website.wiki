@@ -18,3 +18,11 @@ Hier zijn een aantal dingen die wel goed gingen:
 
 
 <img width="1440" alt="Scherm­afbeelding 2023-10-16 om 11 39 40" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/0ff50feb-a232-4a0c-b9f3-e7d8ac3a4fda">
+
+
+
+## Handmatige test 
+
+- De keyboard test: Met tab kun je bijna alles bereiken. Alleen heb je rechtsboven in de site een zoek button staan waar je met tab niet op komt. Voor de rest deed die het goed.
+
+- De voice over test: De voice over doet het goed. Bij alle tabs is er een uitleg over wat er in staat en hoe je er mee op klikt via toetsenbord. 
