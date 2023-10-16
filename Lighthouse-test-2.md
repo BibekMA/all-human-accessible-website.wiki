@@ -2,7 +2,7 @@
 
 
 
-De accesebility score van de website van mijn oude school is 54%. 
+### De accesebility score van de website van mijn oude school is 54%. 
 
 - De images hebben geen alt tribute: Met een alt tribute geef je duidelijker aan wat de img is en dat kan op momenten handig zijn. 
 - De links hebben geen discernable name. Dus volgens mij horen mensen met een screen reader bijvoorbeeld: Read more, maar dat is niet duidelijk genoeg. Ze moeten dus een aria-label toevoegen.
