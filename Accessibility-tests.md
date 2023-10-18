@@ -29,6 +29,8 @@ De links hebben geen duidelijke beschrijven. Het kan voor mensen die screen read
 
  De functie om te zoomen is uitgeschakeld, niet handig voor mensen met minder zicht.
 
- <img src="bo/berichten/deze-week/pasen_op_de_wp/$w,250$6BC99B0E-5535-4C71-8843-A5DA52944442.JPG" width="250" height="444.996">
+
+### Handmatige test
+
 
 
