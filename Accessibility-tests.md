@@ -75,7 +75,9 @@ Hierbij gaat de test niet helemaal goed. Hij is namelijk niet geslaagd voor 1.4.
 
 <img width="1440" alt="Scherm­afbeelding 2023-10-18 om 11 14 08" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/cb2ded0c-b46f-4039-9b47-52270521bc73">
 
+Task: Check the contrast for all icons.
 
+Op het moment hebben we geen icons in onze website staan
 
 
 
