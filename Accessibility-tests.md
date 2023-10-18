@@ -47,17 +47,33 @@ Er worden in de site meerder maal verschillende soorten h1 h2 h3 etc. gebruikt. 
 
 ## Kleur en contrast
  
-Ik heb de kleur en contrast test gedaan op de website waar we niet mee bezig zijn.
+
+- Ik heb de kleur en contrast test gedaan op de website waar we niet mee bezig zijn.
+
+Task: Check the contrast for all normal-sized text.
+Check the contrast for all normal-sized text.
 
 De test in de navbar was geslaagd voor 1.4.3 en 1.2.6 en had een contrast verhouding van 6,3:1. Hij was alleen niet geslaagd voor 1.4.6 (wel voor de grootte van de tekst.) 
 
 De reden dat de contrast verhouding niet slaagt is omdat die niet aan het minimum verhouding van 7:1 doet. 
 
+Voor de rest van de website is alles wel goedgekeurd. Dit komt omdat we veel gebruik maken van zwarte en witte kleuren + we hebben vaak groot font-size wat ook helpt. 
+
 <img width="1440" alt="Scherm­afbeelding 2023-10-18 om 11 04 01" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/1c94c5fe-bf74-4666-8f59-e8e2b6fec924">
 
+Task: Check the contrast for all large-sized text.
 
+De test is hierbij goed gegaan. 
 
+<img width="1440" alt="Scherm­afbeelding 2023-10-18 om 11 12 18" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/90438777-1afa-4c1e-8522-8c73379aca5f">
 
+Ook hier is die goed gegaan
+
+<img width="1440" alt="Scherm­afbeelding 2023-10-18 om 11 13 24" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/259258e8-6bd1-4784-aee0-cf9851ac61f3">
+
+Hierbij gaat de test niet helemaal goed. Hij is namelijk niet geslaagd voor 1.4.6 De reden hiervoor is om dat hij niet voldoet aan het minimumcontrast van 7:1
+
+<img width="1440" alt="Scherm­afbeelding 2023-10-18 om 11 14 08" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/cb2ded0c-b46f-4039-9b47-52270521bc73">
 
 
 
