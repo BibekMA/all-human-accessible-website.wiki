@@ -36,6 +36,16 @@ Keyboard test gaat goed alles is te bereiken met tab. Er is alleen 1 button (sea
 
 De voice over test werkt ook goed. Alle wordt duidelijk uitgelegd, en er word genoeg informatie vernoemd. 
 
+- Interactive elements 
+
+Er staan veel linkjes, de meeste linkjes hebben een hover effect waardoor het duidelijk is dat het een button is. Alleen is hover niet genoeg. Want als je over de website heen kijkt zonder muis heb je best wat links waarbij het niet duidelijk is dat het klikbaar is. Dit is omdat de meeste linkjes gewoon een stukje tekst is zonder underline of iet anders. 
+
+- Heading and landmarks
+
+Er worden in de site meerder maal verschillende soorten h1 h2 h3 etc. gebruikt. Alleen niet begin het soms met bijvoorbeeld h4 en komt daarna h5 of h6. Het is dus beter om te beginnen met h1 en daarmee verder te gaan en niet met h4 of 5 te beginnen
+
+
+
 
 
 
