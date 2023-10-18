@@ -1,4 +1,4 @@
-# Lighthouse test op eigen website
+### Lighouse test op eigen website
 
 
 Mijn eerste lighthouse test is op de client-website. De accessibility is 100%
