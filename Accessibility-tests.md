@@ -14,3 +14,21 @@ De accesebility score van de website van mijn oude school is 54%.
 
 
 <img width="1440" alt="Scherm­afbeelding 2023-10-16 om 11 39 40" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/0ff50feb-a232-4a0c-b9f3-e7d8ac3a4fda">
+
+Alles wat niet goed gaat:
+
+ - Image elements do not have [alt] attributes
+
+In de images staan geen alt tributes, dit is voor als je screen reader gebruikt niet handig, want dan weet je niet wat er in de image staat. Ook is het handiger voor in je code om je images goed te beschrijven als je bijvoorbeeld in een team werkt. Oplossing is dus duidelijke beschrijving in de alt, bij je images.
+
+ - Links do not have a discernible name
+
+De links hebben geen duidelijke beschrijven. Het kan voor mensen die screen readers gebruiken onhandig zijn als ze niet duidelijk te horen krijgen waar de link naar toe gaat. Oplossing is om een duidelijke beschrijving in de a (link) te zetten zodat de mensen die screen readers gebruiken weten waar ze naar toe gaan
+
+ - [user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
+
+ De functie om te zoomen is uitgeschakeld, niet handig voor mensen met minder zicht.
+
+ <img src="bo/berichten/deze-week/pasen_op_de_wp/$w,250$6BC99B0E-5535-4C71-8843-A5DA52944442.JPG" width="250" height="444.996">
+
+
