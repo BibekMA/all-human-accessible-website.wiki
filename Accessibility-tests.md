@@ -47,6 +47,13 @@ Er worden in de site meerder maal verschillende soorten h1 h2 h3 etc. gebruikt. 
 
 ## Kleur en contrast
  
+Ik heb de kleur en contrast test gedaan op de website waar we niet mee bezig zijn.
+
+De test in de navbar was geslaagd voor 1.4.3 en 1.2.6 en had een contrast verhouding van 6,3:1. Hij was alleen niet geslaagd voor 1.4.6 (wel voor de grootte van de tekst.) 
+
+De reden dat de contrast verhouding niet slaagt is omdat die niet aan het minimum verhouding van 7:1 doet. 
+
+<img width="1440" alt="Scherm­afbeelding 2023-10-18 om 11 04 01" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/1c94c5fe-bf74-4666-8f59-e8e2b6fec924">
 
 
 
