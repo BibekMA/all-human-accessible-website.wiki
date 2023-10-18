@@ -32,5 +32,14 @@ De links hebben geen duidelijke beschrijven. Het kan voor mensen die screen read
 
 ### Handmatige test
 
+Keyboard test gaat goed alles is te bereiken met tab. Er is alleen 1 button (search button) rechtsboven waar die niet op komt, mensen die tab gebruiken kunnen dus niks opzoeken. 
+
+De voice over test werkt ook goed. Alle wordt duidelijk uitgelegd, en er word genoeg informatie vernoemd. 
+
+
+
+
+
+
 
 
