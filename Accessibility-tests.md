@@ -30,7 +30,7 @@ De links hebben geen duidelijke beschrijven. Het kan voor mensen die screen read
  De functie om te zoomen is uitgeschakeld, niet handig voor mensen met minder zicht.
 
 
-### Handmatige test
+## Handmatige test
 
 Keyboard test gaat goed alles is te bereiken met tab. Er is alleen 1 button (search button) rechtsboven waar die niet op komt, mensen die tab gebruiken kunnen dus niks opzoeken. 
 
