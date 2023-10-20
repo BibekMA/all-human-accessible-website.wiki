@@ -45,7 +45,7 @@ Er staan veel linkjes, de meeste linkjes hebben een hover effect waardoor het du
 Er worden in de site meerder maal verschillende soorten h1 h2 h3 etc. gebruikt. Alleen niet begin het soms met bijvoorbeeld h4 en komt daarna h5 of h6. Het is dus beter om te beginnen met h1 en daarmee verder te gaan en niet met h4 of 5 te beginnen
 
 
-# Kleur en contrast
+## Kleur en contrast
  
 
 - Ik heb de kleur en contrast test gedaan op de website waar we niet mee bezig zijn.
