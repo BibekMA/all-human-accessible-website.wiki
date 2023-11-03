@@ -1,12 +1,4 @@
-# Analyseren
 
-# Ontwerpen
-
-# Bouwen
-
-# Integreren
-
-# Testen
 
 ### Lighthouse test op eigen website
 
