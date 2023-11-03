@@ -1,12 +1,12 @@
-### Analyseren
+# Analyseren
 
-### Ontwerpen
+# Ontwerpen
 
-### Bouwen
+# Bouwen
 
-### Integreren
+# Integreren
 
-### Testen
+# Testen
 
 ### Lighthouse test op eigen website
 
