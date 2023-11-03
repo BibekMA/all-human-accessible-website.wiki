@@ -76,3 +76,11 @@ Ook hier is die goed gegaan
 Hierbij gaat de test niet helemaal goed. Hij is namelijk niet geslaagd voor 1.4.6 De reden hiervoor is om dat hij niet voldoet aan het minimumcontrast van 7:1
 
 <img width="500" alt="Scherm­afbeelding 2023-10-18 om 11 14 08" src="https://github.com/BibekMA/all-human-accessible-website/assets/144009662/cb2ded0c-b46f-4039-9b47-52270521bc73">
+
+## Feedback van Joost 
+
+Betere structuur en indeling 
+
+Ik moet wat beter letten op de structuur/indeling van mijn WIKI. Ik kan bijvoorbeeld nieuwe pagina's maken zodat er niet te veel op 1 pagina op komt. En ik moet wat beter omgaan met de headers/titels. Ik heb bijvoorbeeld bij kleur en contrast een grotere titelwaarde gegeven terwijl het hoort bij de handmatige test. 
+
+Voor de test zelf kan ik ook de oplossingen gaan opschrijven i.p.v. alleen de problemen. Hierdoor weet ik ook meteen hoe ik het moet oplossen als ik de zelfde fouten maak in mijn websites.
